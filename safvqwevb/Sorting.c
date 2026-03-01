@@ -41,7 +41,7 @@
 
 
 
-//void bubble_sort(int arr[], int n){
+// void bubble_sort(int arr[], int n){
 //    int i;
 //    for(i = 0; i < n; i++){
 //        int j;
@@ -53,7 +53,7 @@
 //            }
 //        }
 //    }
-//}
+// }
 //
 //void print_array(int arr[], int n ){
 //    for(int i = 0; i<n; i++){
